@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Scrapy Debug - maps reviews",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "D:\\Project\\Crawler Spider\\Code\\Review\\scrapy_googlemaps\\scrapy_googlemaps\\.venv\\Lib\\site-packages\\scrapy",
+            "args": ["crawl", "maps_reviews","-a","topic=crawler-profile-scheduler-reviewmap-15min"],
+            //"args": ["crawl", "maps_reviews"],
+            "console": "integratedTerminal",
+            "cwd": "D:\\Project\\Crawler Spider\\Code\\Review\\scrapy_googlemaps\\scrapy_googlemaps"
+        }
+    ]
+}
